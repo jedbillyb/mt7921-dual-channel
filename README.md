@@ -4,7 +4,10 @@
 > laptop, published in case it is useful. It is not affiliated with the Open
 > Wireless Link project, OpenDrop, MediaTek, or Apple. There is no support, no
 > warranty, and no promise that any of this works on your hardware or
-> regulatory domain. Issues and PRs may sit unread.
+> regulatory domain.
+>
+> **Maintenance mode.** I no longer use an iPhone, so I won't be adding to
+> this myself. I'm still happy to maintain it: issues and PRs are welcome.
 >
 > **Despite "kernel" having been in an earlier name for this repo, this is
 > not a kernel fork.** There is no kernel source in this repo, and the
