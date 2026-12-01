@@ -6,7 +6,7 @@
 > warranty, and no promise that any of this works on your hardware or
 > regulatory domain.
 >
-> **Maintenance mode.** I no longer use an iPhone, so I won't be adding to
+> **Note:** I no longer use an iPhone, so I won't be adding to
 > this myself. I'm still happy to maintain it: issues and PRs are welcome.
 >
 > **Despite "kernel" having been in an earlier name for this repo, this is
